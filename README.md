@@ -1,2 +1,2 @@
 # APGIS
-This repo is for APGIS course 
+This repo is for APGIS course only.
